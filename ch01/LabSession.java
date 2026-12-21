@@ -10,11 +10,11 @@ public class LabSession {
         this.reserved = 0;
     }
     public boolean reserve(int seats) {
-        // TODO: validate, update, return result.
-        return false;
+        if (seats > remaining()) return false;
+        reserved += seats;
+        return true;
     }
     public int remaining() {
-        // TODO: calculate remaining seats.
-        return 0;
+        return capacity - reserved;
     }
 }
