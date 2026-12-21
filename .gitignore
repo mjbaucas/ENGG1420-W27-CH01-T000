@@ -1,0 +1,6 @@
+*.class
+build/
+*.exe
+challenge_tests
+team_tests
+.DS_Store
